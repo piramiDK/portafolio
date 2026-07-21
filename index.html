@@ -1,112 +1,216 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Willer González | Portafolio Tecnológico</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css" />
     <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet" />
 </head>
+
 <body>
 
-    <nav class="navbar">
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#" class="logo">&lt;Willer.Dev /&gt;</a>
-            <ul class="nav-links">
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#sobre-mi">Sobre Mí</a></li>
                 <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#experiencia">Experiencia</a></li>
-                <li><a href="#interactivo">Área Interactiva</a></li>
+                <li><a href="#interactivo">Consola</a></li>
             </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span><span></span><span></span>
+            </div>
         </div>
     </nav>
 
-    <header class="hero">
+    <!-- ===== HERO ===== -->
+    <header class="hero" id="hero">
+        <div class="hero-overlay"></div>
         <div class="hero-content">
-            <h1>Hola, soy <span>Willer Pablo González Velasco</span></h1>
-            <p>Desarrollador Backend, Web, Escritorio y Aplicaciones Móviles | Especialista en Servidores y Análisis de Datos</p>
-            <a href="#interactivo" class="btn">Probar Consola Interactiva</a>
+            <div class="hero-badge">Desarrollador Full-Stack</div>
+            <h1 class="hero-title">Hola, soy <span>Willer González</span></h1>
+            <p class="hero-subtitle">
+                Backend · Web · Escritorio · Móviles<br />
+                Especialista en Servidores y Análisis de Datos
+            </p>
+            <div class="hero-actions">
+                <a href="#interactivo" class="btn btn-primary">
+                    <i class="fas fa-terminal"></i> Probar Consola
+                </a>
+                <a href="#sobre-mi" class="btn btn-outline">
+                    <i class="fas fa-chevron-down"></i> Conóceme
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Desplaza</span>
+            <i class="fas fa-chevron-down"></i>
         </div>
     </header>
 
+    <!-- ===== SOBRE MÍ ===== -->
     <section id="sobre-mi" class="section">
-        <h2>Sobre Mí</h2>
-        <div class="container text-center">
-            <p>Soy un profesional de la tecnología apasionado por la arquitectura de software y la optimización de sistemas. Con una sólida trayectoria como <strong>Analista de Tecnología</strong>, me especializo en crear aplicaciones robustas, gestionar infraestructura de servidores y realizar análisis avanzados de bases de datos.</p>
-            <p>Destaco por mi alta adaptabilidad y mi propensión innata a aprender cualquier lenguaje o framework que el proyecto requiera de manera rápida y eficiente.</p>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Sobre Mí</span>
+                <h2>Arquitecto de Soluciones Tecnológicas</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Soy un profesional de la tecnología apasionado por la <strong>arquitectura de software</strong>
+                        y la <strong>optimización de sistemas</strong>. Me especializo en crear aplicaciones robustas,
+                        gestionar infraestructura de servidores y realizar análisis avanzados de bases de datos.
+                    </p>
+                    <p>
+                        Destaco por mi <strong>alta adaptabilidad</strong> y mi propensión innata a aprender
+                        cualquier lenguaje o framework que el proyecto requiera de manera rápida y eficiente.
+                    </p>
+                    <p>
+                        Mi enfoque se centra en escribir código limpio, escalable y mantenible, siempre
+                        buscando las mejores prácticas y patrones de diseño para cada solución.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="8">8</span>
+                            <span class="stat-label">Años de Experiencia</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="12">12</span>
+                            <span class="stat-label">Tecnologías Dominadas</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="code-card">
+                        <div class="code-header">
+                            <span class="code-dot red"></span>
+                            <span class="code-dot yellow"></span>
+                            <span class="code-dot green"></span>
+                            <span class="code-title">willer-dev@workstation</span>
+                        </div>
+                        <div class="code-body">
+                            <span class="code-keyword">const</span> <span class="code-var">developer</span> = <span
+                                class="code-brace">{</span>
+                            <span class="code-prop"> name</span>: <span class="code-string">"Willer González"</span>,
+                            <span class="code-prop"> role</span>: <span class="code-string">"Full-Stack
+                                Developer"</span>,
+                            <span class="code-prop"> passion</span>: <span class="code-string">"Clean Code &
+                                Architecture"</span>,
+                            <span class="code-prop"> learning</span>: <span class="code-boolean">true</span>
+                            <span class="code-brace">}</span>;
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
+    <!-- ===== HABILIDADES ===== -->
     <section id="habilidades" class="section bg-light">
-        <h2>Mis Habilidades</h2>
-        <div class="container grid-3">
-            <div class="card">
-                <h3>Lenguajes Core</h3>
-                <ul>
-                    <li>JavaScript (Frontend & Backend)</li>
-                    <li>Python (Automatización y Backend)</li>
-                    <li>PHP (Laravel & Core)</li>
-                </ul>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Habilidades</span>
+                <h2>Mi Stack Tecnológico</h2>
+                <div class="divider"></div>
             </div>
-            <div class="card">
-                <h3>Frontend & Entorno</h3>
-                <ul>
-                    <li>HTML5 & CSS3 (Diseño Adaptable)</li>
-                    <li>Creación de Interfaces Limpias</li>
-                    <li>Aplicaciones Móviles y de Escritorio</li>
-                </ul>
-            </div>
-            <div class="card">
-                <h3>Infraestructura y Datos</h3>
-                <ul>
-                    <li>Administración y Optimización de Servidores</li>
-                    <li>Modelado y Análisis de Bases de Datos</li>
-                    <li>Seguridad Informática y Soporte de Aplicaciones</li>
-                </ul>
+            <div class="skills-grid">
+                <div class="skill-card" data-delay="0">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Lenguajes Core</h3>
+                    <ul>
+                        <li><span class="skill-dot"></span> JavaScript (Frontend & Backend)</li>
+                        <li><span class="skill-dot"></span> Python (Automatización y Backend)</li>
+                        <li><span class="skill-dot"></span> PHP (Laravel & Core)</li>
+                        <li><span class="skill-dot"></span> TypeScript</li>
+                    </ul>
+                </div>
+                <div class="skill-card" data-delay="0.1">
+                    <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Frontend & Entorno</h3>
+                    <ul>
+                        <li><span class="skill-dot"></span> HTML5 & CSS3 (Diseño Adaptable)</li>
+                        <li><span class="skill-dot"></span> React & Vue.js</li>
+                        <li><span class="skill-dot"></span> Creación de Interfaces Limpias</li>
+                        <li><span class="skill-dot"></span> Aplicaciones Móviles y de Escritorio</li>
+                    </ul>
+                </div>
+                <div class="skill-card" data-delay="0.2">
+                    <div class="skill-icon"><i class="fas fa-server"></i></div>
+                    <h3>Infraestructura y Datos</h3>
+                    <ul>
+                        <li><span class="skill-dot"></span> Administración y Optimización de Servidores</li>
+                        <li><span class="skill-dot"></span> Modelado y Análisis de Bases de Datos</li>
+                        <li><span class="skill-dot"></span> Seguridad Informática y Soporte de Aplicaciones</li>
+                        <li><span class="skill-dot"></span> Docker & Kubernetes</li>
+                    </ul>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="experiencia" class="section">
-        <h2>Experiencia Relevante</h2>
-        <div class="container timeline">
-            <div class="timeline-item">
-                <h4>Gerencia de Tecnología — Misión Fundaproal</h4>
-                <span class="date">Analista II (2018 - Presente)</span>
-                <p>Desarrollo y supervisión de sistemas informáticos, soporte técnico avanzado de aplicaciones de misión crítica, mantenimiento correctivo y preventivo de servidores, redes corporativas y aseguramiento de la conectividad institucional.</p>
-            </div>
-        </div>
-    </section>
-
+    <!-- ===== CONSOLA INTERACTIVA ===== -->
     <section id="interactivo" class="section bg-dark text-white">
-        <h2>Demostración Interactiva: Análisis de Datos</h2>
-        <p class="text-center">Ejecuta consultas de análisis de datos simuladas para ver cómo estructuro y filtro la información en tiempo real.</p>
-        
-        <div class="console-container">
-            <div class="console-header">
-                <span class="dot red"></span>
-                <span class="dot yellow"></span>
-                <span class="dot green"></span>
-                <span class="title">willer-dev@server:~ /analisis-db</span>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag light">Demostración</span>
+                <h2>Análisis de Datos en Tiempo Real</h2>
+                <div class="divider light"></div>
+                <p class="section-subtitle">Ejecuta consultas simuladas para ver cómo estructuro y filtro la
+                    información.</p>
             </div>
-            <div class="console-body">
-                <p class="comment">// Selecciona una consulta predefinida para probar el analizador:</p>
-                <div class="btn-group">
-                    <button onclick="ejecutarQuery('PROYECTOS')">VER PROYECTOS CRÍTICOS</button>
-                    <button onclick="ejecutarQuery('SERVIDORES')">RENDIMIENTO SERVIDORES</button>
-                    <button onclick="ejecutarQuery('LIMPIAR')">LIMPIAR CONSOLA</button>
+
+            <div class="console-container">
+                <div class="console-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="title">willer-dev@server:~ /analisis-db</span>
                 </div>
-                <div id="resultado-consola" class="console-output">
-                    Esperando acción del usuario...
+                <div class="console-body">
+                    <p class="comment">// Selecciona una consulta predefinida para probar el analizador:</p>
+                    <div class="btn-group">
+                        <button onclick="ejecutarQuery('PROYECTOS')">
+                            <i class="fas fa-folder-open"></i> Proyectos
+                        </button>
+                        <button onclick="ejecutarQuery('SERVIDORES')">
+                            <i class="fas fa-server"></i> Servidores
+                        </button>
+                        <button onclick="ejecutarQuery('LIMPIAR')">
+                            <i class="fas fa-eraser"></i> Limpiar
+                        </button>
+                    </div>
+                    <div id="resultado-consola" class="console-output">
+                        <span class="cursor-blink">▌</span> Esperando acción del usuario...
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- ===== FOOTER ===== -->
     <footer class="footer">
-        <p>&copy; 2026 Willer González. Desarrollado con HTML, CSS y JS nativo.</p>
+        <div class="footer-content">
+            <p>&copy; 2026 Willer González. Desarrollado con <i class="fas fa-heart" style="color: #ff4757;"></i> y
+                código nativo.</p>
+            <div class="footer-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
     </footer>
 
+    <!-- ===== SCRIPTS ===== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="script.js"></script>
 </body>
+
 </html>

@@ -1,4 +1,4 @@
-// Base de datos simulada en memoria para análisis
+// ===== DATABASE SIMULADA =====
 const BaseDatosSimulada = {
     proyectos: [
         { id: 1, nombre: "Módulo Backend Laravel Core", estado: "Estable", optimizacion: "98%" },
@@ -12,30 +12,53 @@ const BaseDatosSimulada = {
     ]
 };
 
-// Función del Analizador Interactiva
+// ===== CONSOLA INTERACTIVA =====
 function ejecutarQuery(tipo) {
-    const outputElement = document.getElementById("resultado-consola");
-    outputElement.innerHTML = "Analizando estructuras de datos e indexando registros...\n";
+    const output = document.getElementById("resultado-consola");
+    output.innerHTML = "⏳ Procesando consulta...\n";
 
     setTimeout(() => {
         if (tipo === 'PROYECTOS') {
-            let resultado = "<strong>Query: SELECT * FROM aplicaciones WHERE criticidad = 'ALTA';</strong>\n\n";
-            resultado += "ID  | NOMBRE PROYECTO                        | ESTADO        | OPTIMIZACIÓN\n";
-            resultado += "-----------------------------------------------------------------------\n";
+            let result = "📊 <strong>QUERY: SELECT * FROM aplicaciones WHERE criticidad = 'ALTA';</strong>\n\n";
+            result += "ID  │ NOMBRE PROYECTO                        │ ESTADO        │ OPTIMIZACIÓN\n";
+            result += "────┼─────────────────────────────────────────┼───────────────┼──────────────\n";
             BaseDatosSimulada.proyectos.forEach(p => {
-                resultado += `${p.id.toString().padEnd(3)} | ${p.nombre.padEnd(36)} | ${p.estado.padEnd(13)} | ${p.optimizacion}\n`;
+                result += `${p.id.toString().padEnd(3)} │ ${p.nombre.padEnd(39)} │ ${p.estado.padEnd(13)} │ ${p.optimizacion}\n`;
             });
-            outputElement.innerHTML = resultado;
+            result += "\n✅ Registros encontrados: 3";
+            output.innerHTML = result;
         } else if (tipo === 'SERVIDORES') {
-            let resultado = "<strong>Query: SELECT nodo, os, status FROM infraestructura_red;</strong>\n\n";
-            resultado += "NODO SERVIDOR                       | SISTEMA OPERATIVO | STATUS      | UPTIME\n";
-            resultado += "------------------------------------------------------------------------------\n";
+            let result = "🖥️ <strong>QUERY: SELECT nodo, os, status FROM infraestructura_red;</strong>\n\n";
+            result += "NODO SERVIDOR                       │ SISTEMA OPERATIVO │ STATUS      │ UPTIME\n";
+            result += "─────────────────────────────────────┼───────────────────┼─────────────┼────────\n";
             BaseDatosSimulada.servidores.forEach(s => {
-                resultado += `${s.nodo.padEnd(35)} | ${s.os.padEnd(17)} | ${s.status.padEnd(11)} | ${s.uptime}\n`;
+                result += `${s.nodo.padEnd(35)} │ ${s.os.padEnd(17)} │ ${s.status.padEnd(11)} │ ${s.uptime}\n`;
             });
-            outputElement.innerHTML = resultado;
+            result += "\n✅ Registros encontrados: 3";
+            output.innerHTML = result;
         } else if (tipo === 'LIMPIAR') {
-            outputElement.innerHTML = "Consola limpia. Esperando comandos del analista...";
+            output.innerHTML = '🧹 Consola limpia. Esperando comandos del analista...';
         }
-    }, 500); // Pequeño delay de 500ms para simular procesamiento
+    }, 500);
 }
+
+// ===== GSAP ANIMATIONS =====
+gsap.registerPlugin(ScrollTrigger);
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    // ---- NAVBAR SCROLL ----
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    });
+
+    // ---- HERO ANIMATION ----
+    const heroTL = gsap.timeline({ defaults: { ease: 'power3.out', duration: 1 } });
+    heroTL
+        .from('.hero-badge', { opacity: 0, y: 30, duration: 0.8 })
+        .from('.hero-title', { opacity
