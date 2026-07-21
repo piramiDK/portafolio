@@ -4,33 +4,109 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Willer González | Portafolio Tecnológico</title>
+
+    <!-- ===== TÍTULO Y DESCRIPCIÓN ===== -->
+    <title>Willer González | Desarrollador Full-Stack & Arquitecto de Software</title>
+    <meta name="description"
+        content="Portafolio de Willer González, Desarrollador Full-Stack especializado en Backend, Web, Escritorio, Móviles, Servidores y Análisis de Datos. +10 años de experiencia." />
+    <meta name="keywords"
+        content="Willer González, desarrollador full-stack, backend, frontend, javascript, python, php, typescript, react, vue, docker, kubernetes, servidores, análisis de datos" />
+    <meta name="author" content="Willer Pablo González Velasco" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://willerdev.com" />
+
+    <!-- ===== OPEN GRAPH / REDES SOCIALES ===== -->
+    <meta property="og:title" content="Willer González | Desarrollador Full-Stack & Arquitecto de Software" />
+    <meta property="og:description"
+        content="Portafolio de Willer González, especialista en Backend, Web, Escritorio, Móviles, Servidores y Análisis de Datos." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://willerdev.com" />
+    <meta property="og:image" content="https://willerdev.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- ===== TWITTER CARDS ===== -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Willer González | Desarrollador Full-Stack & Arquitecto de Software" />
+    <meta name="twitter:description"
+        content="Portafolio de Willer González, especialista en Backend, Web, Escritorio, Móviles, Servidores y Análisis de Datos." />
+    <meta name="twitter:image" content="https://willerdev.com/og-image.jpg" />
+
+    <!-- ===== SCHEMA.ORG / DATOS ESTRUCTURADOS ===== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Willer Pablo González Velasco",
+            "jobTitle": "Full-Stack Developer",
+            "url": "https://willerdev.com",
+            "description": "Desarrollador Full-Stack especializado en Backend, Web, Escritorio, Móviles, Servidores y Análisis de Datos.",
+            "knowsAbout": [
+                "JavaScript",
+                "Python",
+                "PHP",
+                "TypeScript",
+                "React",
+                "Vue.js",
+                "Docker",
+                "Kubernetes",
+                "Backend Development",
+                "Frontend Development",
+                "Database Management",
+                "Server Administration"
+            ],
+            "worksFor": {
+                "@type": "Organization",
+                "name": "Freelance"
+            },
+            "sameAs": [
+                "https://github.com/willergonzalez",
+                "https://linkedin.com/in/willergonzalez",
+                "https://twitter.com/willergonzalez"
+            ]
+        }
+    </script>
+
+    <!-- ===== FAVICON ===== -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>" />
+    <link rel="apple-touch-icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>" />
+
+    <!-- ===== ESTILOS ===== -->
     <link rel="stylesheet" href="styles.css" />
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
         rel="stylesheet" />
+
+    <!-- ===== FONT AWESOME ===== -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous" defer></script>
+
+    <!-- ===== PRELOAD / PREFETCH ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://kit.fontawesome.com" />
 </head>
 
 <body>
 
     <!-- ===== NAVBAR ===== -->
-    <nav class="navbar" id="navbar">
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
         <div class="nav-container">
-            <a href="#" class="logo">&lt;Willer.Dev /&gt;</a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#sobre-mi">Sobre Mí</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#interactivo">Consola</a></li>
+            <a href="#" class="logo" aria-label="Willer Dev - Inicio">&lt;Willer.Dev /&gt;</a>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#sobre-mi" role="menuitem">Sobre Mí</a></li>
+                <li role="none"><a href="#habilidades" role="menuitem">Habilidades</a></li>
+                <li role="none"><a href="#interactivo" role="menuitem">Consola</a></li>
             </ul>
-            <div class="menu-toggle" id="menuToggle">
+            <div class="menu-toggle" id="menuToggle" aria-label="Abrir menú" role="button" tabindex="0">
                 <span></span><span></span><span></span>
             </div>
         </div>
     </nav>
 
     <!-- ===== HERO ===== -->
-    <header class="hero" id="hero">
-        <div class="hero-overlay"></div>
+    <header class="hero" id="hero" role="banner">
+        <div class="hero-overlay" aria-hidden="true"></div>
         <div class="hero-content">
             <div class="hero-badge">Desarrollador Full-Stack</div>
             <h1 class="hero-title">Hola, soy <span>Willer González</span></h1>
@@ -40,26 +116,26 @@
             </p>
             <div class="hero-actions">
                 <a href="#interactivo" class="btn btn-primary">
-                    <i class="fas fa-terminal"></i> Probar Consola
+                    <i class="fas fa-terminal" aria-hidden="true"></i> Probar Consola
                 </a>
                 <a href="#sobre-mi" class="btn btn-outline">
-                    <i class="fas fa-chevron-down"></i> Conóceme
+                    <i class="fas fa-chevron-down" aria-hidden="true"></i> Conóceme
                 </a>
             </div>
         </div>
-        <div class="scroll-indicator">
+        <div class="scroll-indicator" aria-hidden="true">
             <span>Desplaza</span>
             <i class="fas fa-chevron-down"></i>
         </div>
     </header>
 
     <!-- ===== SOBRE MÍ ===== -->
-    <section id="sobre-mi" class="section">
+    <section id="sobre-mi" class="section" aria-labelledby="sobre-mi-title">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">Sobre Mí</span>
-                <h2>Arquitecto de Soluciones Tecnológicas</h2>
-                <div class="divider"></div>
+                <h2 id="sobre-mi-title">Arquitecto de Soluciones Tecnológicas</h2>
+                <div class="divider" aria-hidden="true"></div>
             </div>
             <div class="about-grid">
                 <div class="about-text">
@@ -78,16 +154,16 @@
                     </p>
                     <div class="about-stats">
                         <div class="stat">
-                            <span class="stat-number" data-count="8">8</span>
+                            <span class="stat-number" data-count="10">10</span>
                             <span class="stat-label">Años de Experiencia</span>
                         </div>
                         <div class="stat">
-                            <span class="stat-number" data-count="12">12</span>
+                            <span class="stat-number" data-count="14">14</span>
                             <span class="stat-label">Tecnologías Dominadas</span>
                         </div>
                     </div>
                 </div>
-                <div class="about-image">
+                <div class="about-image" aria-hidden="true">
                     <div class="code-card">
                         <div class="code-header">
                             <span class="code-dot red"></span>
@@ -113,42 +189,46 @@
     </section>
 
     <!-- ===== HABILIDADES ===== -->
-    <section id="habilidades" class="section bg-light">
+    <section id="habilidades" class="section bg-light" aria-labelledby="habilidades-title">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">Habilidades</span>
-                <h2>Mi Stack Tecnológico</h2>
-                <div class="divider"></div>
+                <h2 id="habilidades-title">Mi Stack Tecnológico</h2>
+                <div class="divider" aria-hidden="true"></div>
             </div>
             <div class="skills-grid">
                 <div class="skill-card" data-delay="0">
-                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <div class="skill-icon" aria-hidden="true"><i class="fas fa-code"></i></div>
                     <h3>Lenguajes Core</h3>
                     <ul>
-                        <li><span class="skill-dot"></span> JavaScript (Frontend & Backend)</li>
-                        <li><span class="skill-dot"></span> Python (Automatización y Backend)</li>
-                        <li><span class="skill-dot"></span> PHP (Laravel & Core)</li>
-                        <li><span class="skill-dot"></span> TypeScript</li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> JavaScript (Frontend & Backend)</li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> Python (Automatización y Backend)</li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> PHP (Laravel & Core)</li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> TypeScript</li>
                     </ul>
                 </div>
                 <div class="skill-card" data-delay="0.1">
-                    <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="skill-icon" aria-hidden="true"><i class="fas fa-laptop-code"></i></div>
                     <h3>Frontend & Entorno</h3>
                     <ul>
-                        <li><span class="skill-dot"></span> HTML5 & CSS3 (Diseño Adaptable)</li>
-                        <li><span class="skill-dot"></span> React & Vue.js</li>
-                        <li><span class="skill-dot"></span> Creación de Interfaces Limpias</li>
-                        <li><span class="skill-dot"></span> Aplicaciones Móviles y de Escritorio</li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> HTML5 & CSS3 (Diseño Adaptable)</li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> React & Vue.js</li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> Creación de Interfaces Limpias</li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> Aplicaciones Móviles y de Escritorio</li>
                     </ul>
                 </div>
                 <div class="skill-card" data-delay="0.2">
-                    <div class="skill-icon"><i class="fas fa-server"></i></div>
+                    <div class="skill-icon" aria-hidden="true"><i class="fas fa-server"></i></div>
                     <h3>Infraestructura y Datos</h3>
                     <ul>
-                        <li><span class="skill-dot"></span> Administración y Optimización de Servidores</li>
-                        <li><span class="skill-dot"></span> Modelado y Análisis de Bases de Datos</li>
-                        <li><span class="skill-dot"></span> Seguridad Informática y Soporte de Aplicaciones</li>
-                        <li><span class="skill-dot"></span> Docker & Kubernetes</li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> Administración y Optimización de
+                            Servidores
+                        </li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> Modelado y Análisis de Bases de Datos
+                        </li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> Seguridad Informática y Soporte de
+                            Aplicaciones</li>
+                        <li><span class="skill-dot" aria-hidden="true"></span> Docker & Kubernetes</li>
                     </ul>
                 </div>
             </div>
@@ -156,38 +236,38 @@
     </section>
 
     <!-- ===== CONSOLA INTERACTIVA ===== -->
-    <section id="interactivo" class="section bg-dark text-white">
+    <section id="interactivo" class="section bg-dark text-white" aria-labelledby="interactivo-title">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag light">Demostración</span>
-                <h2>Análisis de Datos en Tiempo Real</h2>
-                <div class="divider light"></div>
+                <h2 id="interactivo-title">Análisis de Datos en Tiempo Real</h2>
+                <div class="divider light" aria-hidden="true"></div>
                 <p class="section-subtitle">Ejecuta consultas simuladas para ver cómo estructuro y filtro la
                     información.</p>
             </div>
 
-            <div class="console-container">
+            <div class="console-container" role="application" aria-label="Consola interactiva de análisis de datos">
                 <div class="console-header">
-                    <span class="dot red"></span>
-                    <span class="dot yellow"></span>
-                    <span class="dot green"></span>
+                    <span class="dot red" aria-hidden="true"></span>
+                    <span class="dot yellow" aria-hidden="true"></span>
+                    <span class="dot green" aria-hidden="true"></span>
                     <span class="title">willer-dev@server:~ /analisis-db</span>
                 </div>
                 <div class="console-body">
                     <p class="comment">// Selecciona una consulta predefinida para probar el analizador:</p>
-                    <div class="btn-group">
-                        <button onclick="ejecutarQuery('PROYECTOS')">
-                            <i class="fas fa-folder-open"></i> Proyectos
+                    <div class="btn-group" role="group" aria-label="Botones de consulta">
+                        <button onclick="ejecutarQuery('PROYECTOS')" aria-label="Ver proyectos críticos">
+                            <i class="fas fa-folder-open" aria-hidden="true"></i> Proyectos
                         </button>
-                        <button onclick="ejecutarQuery('SERVIDORES')">
-                            <i class="fas fa-server"></i> Servidores
+                        <button onclick="ejecutarQuery('SERVIDORES')" aria-label="Ver rendimiento de servidores">
+                            <i class="fas fa-server" aria-hidden="true"></i> Servidores
                         </button>
-                        <button onclick="ejecutarQuery('LIMPIAR')">
-                            <i class="fas fa-eraser"></i> Limpiar
+                        <button onclick="ejecutarQuery('LIMPIAR')" aria-label="Limpiar consola">
+                            <i class="fas fa-eraser" aria-hidden="true"></i> Limpiar
                         </button>
                     </div>
-                    <div id="resultado-consola" class="console-output">
-                        <span class="cursor-blink">▌</span> Esperando acción del usuario...
+                    <div id="resultado-consola" class="console-output" role="log" aria-live="polite">
+                        <span class="cursor-blink" aria-hidden="true">▌</span> Esperando acción del usuario...
                     </div>
                 </div>
             </div>
@@ -195,22 +275,22 @@
     </section>
 
     <!-- ===== FOOTER ===== -->
-    <footer class="footer">
+    <footer class="footer" role="contentinfo">
         <div class="footer-content">
-            <p>&copy; 2026 Willer González. Desarrollado con <i class="fas fa-heart" style="color: #ff4757;"></i> y
-                código nativo.</p>
-            <div class="footer-links">
-                <a href="#"><i class="fab fa-github"></i></a>
-                <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
+            <p>&copy; 2026 <strong>Willer González</strong>. Desarrollado con <i class="fas fa-heart"
+                    style="color: #ff4757;" aria-hidden="true"></i> y código nativo.</p>
+            <div class="footer-links" aria-label="Redes sociales">
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
             </div>
         </div>
     </footer>
 
     <!-- ===== SCRIPTS ===== -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
 </body>
 
 </html>
