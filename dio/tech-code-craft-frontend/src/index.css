@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #020617;
+  color: white;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(25, 215, 255, .35);
+}
+
+.glass {
+  background: linear-gradient(135deg, rgba(255,255,255,.12), rgba(255,255,255,.04));
+  border: 1px solid rgba(255,255,255,.16);
+  backdrop-filter: blur(18px);
+}
+
+.neon-text {
+  text-shadow: 0 0 18px rgba(25, 215, 255, .7), 0 0 40px rgba(23, 107, 255, .45);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #fff 0%, #72EAFF 45%, #19D7FF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.circuit-line {
+  position: absolute;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(25, 215, 255, .65), transparent);
+  opacity: .65;
+}
+
+.chat-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.chat-scroll::-webkit-scrollbar-thumb {
+  background: rgba(25, 215, 255, .45);
+  border-radius: 999px;
+}
